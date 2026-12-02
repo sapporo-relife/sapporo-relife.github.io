@@ -92,3 +92,7 @@ footer p{margin:4px 0}.foot-note{font-size:12px;opacity:.85}
 .post-card .pc-title{display:block;font-size:14px;line-height:1.5;font-weight:bold}
 @media(max-width:640px){.entry a.post-card img{width:96px}.post-card .pc-title{font-size:13px}}
 .foot-links{margin:6px 0}.foot-links a{color:inherit;text-decoration:underline}
+
+.entry table{border-collapse:collapse;width:100%;margin:1.2em 0;font-size:15px}
+.entry table th,.entry table td{border:1px solid var(--line);padding:7px 12px}
+.entry table th{background:var(--soft);font-weight:700}
