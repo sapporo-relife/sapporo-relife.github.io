@@ -96,3 +96,19 @@ footer p{margin:4px 0}.foot-note{font-size:12px;opacity:.85}
 .entry table{border-collapse:collapse;width:100%;margin:1.2em 0;font-size:15px}
 .entry table th,.entry table td{border:1px solid var(--line);padding:7px 12px}
 .entry table th{background:var(--soft);font-weight:700}
+
+/* household-audit: 大項目/中項目の表 */
+.entry .fig-mid img{max-width:400px;width:100%;display:block;margin:0 auto}
+.entry .fig-tall img{max-width:320px;width:100%;display:block;margin:0 auto}
+.entry .fig-wide img{max-width:100%;width:100%;display:block;margin:0 auto}
+.cat-sides{display:flex;flex-wrap:wrap;margin:6px 0 0;border:1px solid var(--line)}
+.cat-side{flex:1 1 280px;min-width:0}
+.cat-side+.cat-side{border-left:1px solid var(--line)}
+.entry .cat-table{border-collapse:collapse;width:100%;margin:0;font-size:14px}
+.entry .cat-table th,.entry .cat-table td{border:0;padding:5px 10px;vertical-align:top;text-align:left}
+.entry .cat-table th{background:#f7d9ca;font-weight:700;border-bottom:1px solid var(--line)}
+.entry .cat-table tbody+tbody tr:first-child td{border-top:1px solid var(--line)}
+.entry .cat-table td.big{font-weight:700;white-space:nowrap}
+.entry .cat-plain{width:100%;margin:1em 0}
+.entry .cat-plain td{vertical-align:top;line-height:1.7}
+@media(max-width:560px){.cat-side+.cat-side{border-left:0;border-top:1px solid var(--line)}}
