@@ -18,7 +18,7 @@ img{max-width:100%;height:auto}
 .list-title small{display:block;font-size:13px;font-weight:400;margin-top:4px}
 .cards{list-style:none;margin:0;padding:0;display:grid;gap:18px}
 .card{display:grid;grid-template-columns:150px 1fr;gap:16px;text-decoration:none;color:inherit}
-.thumb{display:block;aspect-ratio:4/3;background:var(--soft);overflow:hidden;border-radius:6px}
+.thumb{display:block;aspect-ratio:16/9;background:var(--soft);overflow:hidden;border-radius:6px}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .card-title{display:block;font-weight:700;line-height:1.5;color:var(--accent)}
 .card-desc{display:block;font-size:13px;line-height:1.6;margin-top:4px;color:#6b5a50;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
