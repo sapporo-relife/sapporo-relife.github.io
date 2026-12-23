@@ -16,6 +16,7 @@ img{max-width:100%;height:auto}
 @media(min-width:900px){.wrap{grid-template-columns:minmax(0,1fr) 300px}}
 .list-title{font-size:22px;color:var(--accent);margin:0 0 18px;border-bottom:3px solid var(--brand);padding-bottom:8px}
 .list-title small{display:block;font-size:13px;font-weight:400;margin-top:4px}
+.cat-intro{margin:0 0 22px;font-size:15px;line-height:1.9}
 .cards{list-style:none;margin:0;padding:0;display:grid;gap:18px}
 .card{display:grid;grid-template-columns:150px 1fr;gap:16px;text-decoration:none;color:inherit}
 .thumb{display:block;aspect-ratio:16/9;background:var(--soft);overflow:hidden;border-radius:6px}
